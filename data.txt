@@ -1,0 +1,1 @@
+{"title":"на ноги","description":"ноги","workout_date":"2026-05-07","duration":"23","intensity":"Высокая","place":["Спортзал"],"type":"Силовая"}
